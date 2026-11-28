@@ -2,130 +2,130 @@
   "service": "unicollect-guard",
   "status": "online",
   "online": true,
-  "base_url": "https://outcome-silly-episodes-starting.trycloudflare.com",
+  "base_url": "https://occurring-appliance-reference-chief.trycloudflare.com",
   "links": {
-    "panel": "https://outcome-silly-episodes-starting.trycloudflare.com",
-    "api": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1",
-    "health": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/health",
-    "swagger": "https://outcome-silly-episodes-starting.trycloudflare.com/docs",
-    "redoc": "https://outcome-silly-episodes-starting.trycloudflare.com/redoc",
-    "openapi": "https://outcome-silly-episodes-starting.trycloudflare.com/openapi.json",
-    "guide": "https://outcome-silly-episodes-starting.trycloudflare.com/api-docs"
+    "panel": "https://occurring-appliance-reference-chief.trycloudflare.com",
+    "api": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1",
+    "health": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/health",
+    "swagger": "https://occurring-appliance-reference-chief.trycloudflare.com/docs",
+    "redoc": "https://occurring-appliance-reference-chief.trycloudflare.com/redoc",
+    "openapi": "https://occurring-appliance-reference-chief.trycloudflare.com/openapi.json",
+    "guide": "https://occurring-appliance-reference-chief.trycloudflare.com/api-docs"
   },
   "endpoints": [
     {
       "method": "GET",
       "path": "/api/v1",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1"
     },
     {
       "method": "GET",
       "path": "/api/v1/health",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/health"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/health"
     },
     {
       "method": "GET",
       "path": "/api/v1/ready",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/ready"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/ready"
     },
     {
       "method": "GET",
       "path": "/api/v1/info",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/info"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/info"
     },
     {
       "method": "GET",
       "path": "/api/v1/models",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/models"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/models"
     },
     {
       "method": "GET",
       "path": "/api/v1/config",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/config"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/config"
     },
     {
       "method": "GET",
       "path": "/api/v1/stats",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/stats"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/stats"
     },
     {
       "method": "GET",
       "path": "/api/v1/check",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/check"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/check"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check/batch",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/check/batch"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/check/batch"
     },
     {
       "method": "POST",
       "path": "/api/v1/verdict",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/verdict"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/verdict"
     },
     {
       "method": "POST",
       "path": "/api/v1/score",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/score"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/score"
     },
     {
       "method": "POST",
       "path": "/api/v1/sentences",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/sentences"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/sentences"
     },
     {
       "method": "POST",
       "path": "/api/v1/censor",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/censor"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/censor"
     },
     {
       "method": "POST",
       "path": "/api/v1/moderations",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/moderations"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/moderations"
     },
     {
       "method": "POST",
       "path": "/api/v1/profanity",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/profanity"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/profanity"
     },
     {
       "method": "POST",
       "path": "/api/v1/language",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/language"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/language"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/detect",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/fingilish/detect"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/fingilish/detect"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/transliterate",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/fingilish/transliterate"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/fingilish/transliterate"
     },
     {
       "method": "POST",
       "path": "/api/v1/normalize",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/v1/normalize"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/v1/normalize"
     },
     {
       "method": "POST",
       "path": "/api/check",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/api/check"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/api/check"
     },
     {
       "method": "GET",
       "path": "/health",
-      "url": "https://outcome-silly-episodes-starting.trycloudflare.com/health"
+      "url": "https://occurring-appliance-reference-chief.trycloudflare.com/health"
     }
   ],
-  "updated_at": "2026-11-28T18:37:39+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46176568277",
-  "run_number": 1,
+  "updated_at": "2026-11-28T23:27:40+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46201444513",
+  "run_number": 2,
   "commit": "e363073"
 }
