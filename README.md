@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TernuxPJ/TernuxPJ/main/banner.png" alt="Unicollect" width="240" />
+  <img src="pages/assets/favicon.svg" alt="Unicollect" width="128" />
 </p>
 
 <h1 align="center">Unicollect</h1>
