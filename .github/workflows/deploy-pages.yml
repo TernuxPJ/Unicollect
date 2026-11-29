@@ -3,6 +3,12 @@ name: Deploy Unicollect to GitHub Pages
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - 'README.md'
+      - '*.md'
+      - 'LICENSE'
+      - 'assets/logo.svg'
+      - '.gitignore'
   workflow_dispatch:
 
 permissions:
