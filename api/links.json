@@ -2,130 +2,130 @@
   "service": "unicollect-guard",
   "status": "online",
   "online": true,
-  "base_url": "https://compiled-symptoms-imagination-legends.trycloudflare.com",
+  "base_url": "https://acknowledged-act-recognition-event.trycloudflare.com",
   "links": {
-    "panel": "https://compiled-symptoms-imagination-legends.trycloudflare.com",
-    "api": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1",
-    "health": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/health",
-    "swagger": "https://compiled-symptoms-imagination-legends.trycloudflare.com/docs",
-    "redoc": "https://compiled-symptoms-imagination-legends.trycloudflare.com/redoc",
-    "openapi": "https://compiled-symptoms-imagination-legends.trycloudflare.com/openapi.json",
-    "guide": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api-docs"
+    "panel": "https://acknowledged-act-recognition-event.trycloudflare.com",
+    "api": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1",
+    "health": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/health",
+    "swagger": "https://acknowledged-act-recognition-event.trycloudflare.com/docs",
+    "redoc": "https://acknowledged-act-recognition-event.trycloudflare.com/redoc",
+    "openapi": "https://acknowledged-act-recognition-event.trycloudflare.com/openapi.json",
+    "guide": "https://acknowledged-act-recognition-event.trycloudflare.com/api-docs"
   },
   "endpoints": [
     {
       "method": "GET",
       "path": "/api/v1",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1"
     },
     {
       "method": "GET",
       "path": "/api/v1/health",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/health"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/health"
     },
     {
       "method": "GET",
       "path": "/api/v1/ready",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/ready"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/ready"
     },
     {
       "method": "GET",
       "path": "/api/v1/info",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/info"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/info"
     },
     {
       "method": "GET",
       "path": "/api/v1/models",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/models"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/models"
     },
     {
       "method": "GET",
       "path": "/api/v1/config",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/config"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/config"
     },
     {
       "method": "GET",
       "path": "/api/v1/stats",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/stats"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/stats"
     },
     {
       "method": "GET",
       "path": "/api/v1/check",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/check"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/check"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check/batch",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/check/batch"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/check/batch"
     },
     {
       "method": "POST",
       "path": "/api/v1/verdict",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/verdict"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/verdict"
     },
     {
       "method": "POST",
       "path": "/api/v1/score",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/score"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/score"
     },
     {
       "method": "POST",
       "path": "/api/v1/sentences",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/sentences"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/sentences"
     },
     {
       "method": "POST",
       "path": "/api/v1/censor",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/censor"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/censor"
     },
     {
       "method": "POST",
       "path": "/api/v1/moderations",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/moderations"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/moderations"
     },
     {
       "method": "POST",
       "path": "/api/v1/profanity",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/profanity"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/profanity"
     },
     {
       "method": "POST",
       "path": "/api/v1/language",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/language"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/language"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/detect",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/fingilish/detect"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/fingilish/detect"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/transliterate",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/fingilish/transliterate"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/fingilish/transliterate"
     },
     {
       "method": "POST",
       "path": "/api/v1/normalize",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/v1/normalize"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/v1/normalize"
     },
     {
       "method": "POST",
       "path": "/api/check",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/api/check"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/api/check"
     },
     {
       "method": "GET",
       "path": "/health",
-      "url": "https://compiled-symptoms-imagination-legends.trycloudflare.com/health"
+      "url": "https://acknowledged-act-recognition-event.trycloudflare.com/health"
     }
   ],
-  "updated_at": "2026-11-29T15:40:10+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46279440037",
-  "run_number": 7,
-  "commit": "a55871d"
+  "updated_at": "2026-11-29T15:42:23+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46279648373",
+  "run_number": 9,
+  "commit": "8e2a2a7"
 }
