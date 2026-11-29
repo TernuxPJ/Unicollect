@@ -2,130 +2,130 @@
   "service": "unicollect-guard",
   "status": "online",
   "online": true,
-  "base_url": "https://rings-face-spirits-tomorrow.trycloudflare.com",
+  "base_url": "https://presence-boats-consultant-described.trycloudflare.com",
   "links": {
-    "panel": "https://rings-face-spirits-tomorrow.trycloudflare.com",
-    "api": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1",
-    "health": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/health",
-    "swagger": "https://rings-face-spirits-tomorrow.trycloudflare.com/docs",
-    "redoc": "https://rings-face-spirits-tomorrow.trycloudflare.com/redoc",
-    "openapi": "https://rings-face-spirits-tomorrow.trycloudflare.com/openapi.json",
-    "guide": "https://rings-face-spirits-tomorrow.trycloudflare.com/api-docs"
+    "panel": "https://presence-boats-consultant-described.trycloudflare.com",
+    "api": "https://presence-boats-consultant-described.trycloudflare.com/api/v1",
+    "health": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/health",
+    "swagger": "https://presence-boats-consultant-described.trycloudflare.com/docs",
+    "redoc": "https://presence-boats-consultant-described.trycloudflare.com/redoc",
+    "openapi": "https://presence-boats-consultant-described.trycloudflare.com/openapi.json",
+    "guide": "https://presence-boats-consultant-described.trycloudflare.com/api-docs"
   },
   "endpoints": [
     {
       "method": "GET",
       "path": "/api/v1",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1"
     },
     {
       "method": "GET",
       "path": "/api/v1/health",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/health"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/health"
     },
     {
       "method": "GET",
       "path": "/api/v1/ready",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/ready"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/ready"
     },
     {
       "method": "GET",
       "path": "/api/v1/info",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/info"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/info"
     },
     {
       "method": "GET",
       "path": "/api/v1/models",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/models"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/models"
     },
     {
       "method": "GET",
       "path": "/api/v1/config",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/config"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/config"
     },
     {
       "method": "GET",
       "path": "/api/v1/stats",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/stats"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/stats"
     },
     {
       "method": "GET",
       "path": "/api/v1/check",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/check"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/check"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check/batch",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/check/batch"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/check/batch"
     },
     {
       "method": "POST",
       "path": "/api/v1/verdict",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/verdict"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/verdict"
     },
     {
       "method": "POST",
       "path": "/api/v1/score",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/score"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/score"
     },
     {
       "method": "POST",
       "path": "/api/v1/sentences",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/sentences"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/sentences"
     },
     {
       "method": "POST",
       "path": "/api/v1/censor",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/censor"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/censor"
     },
     {
       "method": "POST",
       "path": "/api/v1/moderations",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/moderations"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/moderations"
     },
     {
       "method": "POST",
       "path": "/api/v1/profanity",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/profanity"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/profanity"
     },
     {
       "method": "POST",
       "path": "/api/v1/language",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/language"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/language"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/detect",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/fingilish/detect"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/fingilish/detect"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/transliterate",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/fingilish/transliterate"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/fingilish/transliterate"
     },
     {
       "method": "POST",
       "path": "/api/v1/normalize",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/v1/normalize"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/v1/normalize"
     },
     {
       "method": "POST",
       "path": "/api/check",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/api/check"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/api/check"
     },
     {
       "method": "GET",
       "path": "/health",
-      "url": "https://rings-face-spirits-tomorrow.trycloudflare.com/health"
+      "url": "https://presence-boats-consultant-described.trycloudflare.com/health"
     }
   ],
-  "updated_at": "2026-11-29T09:08:56+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46245694312",
-  "run_number": 4,
+  "updated_at": "2026-11-29T14:02:04+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46270055973",
+  "run_number": 5,
   "commit": "e363073"
 }
