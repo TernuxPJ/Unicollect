@@ -2,130 +2,130 @@
   "service": "unicollect-guard",
   "status": "online",
   "online": true,
-  "base_url": "https://soma-matter-levitra-rapidly.trycloudflare.com",
+  "base_url": "https://receiving-classics-companion-contacted.trycloudflare.com",
   "links": {
-    "panel": "https://soma-matter-levitra-rapidly.trycloudflare.com",
-    "api": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1",
-    "health": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/health",
-    "swagger": "https://soma-matter-levitra-rapidly.trycloudflare.com/docs",
-    "redoc": "https://soma-matter-levitra-rapidly.trycloudflare.com/redoc",
-    "openapi": "https://soma-matter-levitra-rapidly.trycloudflare.com/openapi.json",
-    "guide": "https://soma-matter-levitra-rapidly.trycloudflare.com/api-docs"
+    "panel": "https://receiving-classics-companion-contacted.trycloudflare.com",
+    "api": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1",
+    "health": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/health",
+    "swagger": "https://receiving-classics-companion-contacted.trycloudflare.com/docs",
+    "redoc": "https://receiving-classics-companion-contacted.trycloudflare.com/redoc",
+    "openapi": "https://receiving-classics-companion-contacted.trycloudflare.com/openapi.json",
+    "guide": "https://receiving-classics-companion-contacted.trycloudflare.com/api-docs"
   },
   "endpoints": [
     {
       "method": "GET",
       "path": "/api/v1",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1"
     },
     {
       "method": "GET",
       "path": "/api/v1/health",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/health"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/health"
     },
     {
       "method": "GET",
       "path": "/api/v1/ready",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/ready"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/ready"
     },
     {
       "method": "GET",
       "path": "/api/v1/info",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/info"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/info"
     },
     {
       "method": "GET",
       "path": "/api/v1/models",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/models"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/models"
     },
     {
       "method": "GET",
       "path": "/api/v1/config",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/config"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/config"
     },
     {
       "method": "GET",
       "path": "/api/v1/stats",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/stats"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/stats"
     },
     {
       "method": "GET",
       "path": "/api/v1/check",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/check"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/check"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check/batch",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/check/batch"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/check/batch"
     },
     {
       "method": "POST",
       "path": "/api/v1/verdict",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/verdict"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/verdict"
     },
     {
       "method": "POST",
       "path": "/api/v1/score",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/score"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/score"
     },
     {
       "method": "POST",
       "path": "/api/v1/sentences",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/sentences"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/sentences"
     },
     {
       "method": "POST",
       "path": "/api/v1/censor",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/censor"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/censor"
     },
     {
       "method": "POST",
       "path": "/api/v1/moderations",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/moderations"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/moderations"
     },
     {
       "method": "POST",
       "path": "/api/v1/profanity",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/profanity"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/profanity"
     },
     {
       "method": "POST",
       "path": "/api/v1/language",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/language"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/language"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/detect",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/fingilish/detect"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/fingilish/detect"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/transliterate",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/fingilish/transliterate"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/fingilish/transliterate"
     },
     {
       "method": "POST",
       "path": "/api/v1/normalize",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/v1/normalize"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/v1/normalize"
     },
     {
       "method": "POST",
       "path": "/api/check",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/api/check"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/api/check"
     },
     {
       "method": "GET",
       "path": "/health",
-      "url": "https://soma-matter-levitra-rapidly.trycloudflare.com/health"
+      "url": "https://receiving-classics-companion-contacted.trycloudflare.com/health"
     }
   ],
-  "updated_at": "2026-12-01T16:09:44+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46687111844",
-  "run_number": 19,
+  "updated_at": "2026-12-01T21:00:01+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46743362116",
+  "run_number": 20,
   "commit": "2600fb4"
 }
