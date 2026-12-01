@@ -2,130 +2,130 @@
   "service": "unicollect-guard",
   "status": "online",
   "online": true,
-  "base_url": "https://own-producers-participants-levitra.trycloudflare.com",
+  "base_url": "https://corporation-physiology-chevy-sales.trycloudflare.com",
   "links": {
-    "panel": "https://own-producers-participants-levitra.trycloudflare.com",
-    "api": "https://own-producers-participants-levitra.trycloudflare.com/api/v1",
-    "health": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/health",
-    "swagger": "https://own-producers-participants-levitra.trycloudflare.com/docs",
-    "redoc": "https://own-producers-participants-levitra.trycloudflare.com/redoc",
-    "openapi": "https://own-producers-participants-levitra.trycloudflare.com/openapi.json",
-    "guide": "https://own-producers-participants-levitra.trycloudflare.com/api-docs"
+    "panel": "https://corporation-physiology-chevy-sales.trycloudflare.com",
+    "api": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1",
+    "health": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/health",
+    "swagger": "https://corporation-physiology-chevy-sales.trycloudflare.com/docs",
+    "redoc": "https://corporation-physiology-chevy-sales.trycloudflare.com/redoc",
+    "openapi": "https://corporation-physiology-chevy-sales.trycloudflare.com/openapi.json",
+    "guide": "https://corporation-physiology-chevy-sales.trycloudflare.com/api-docs"
   },
   "endpoints": [
     {
       "method": "GET",
       "path": "/api/v1",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1"
     },
     {
       "method": "GET",
       "path": "/api/v1/health",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/health"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/health"
     },
     {
       "method": "GET",
       "path": "/api/v1/ready",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/ready"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/ready"
     },
     {
       "method": "GET",
       "path": "/api/v1/info",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/info"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/info"
     },
     {
       "method": "GET",
       "path": "/api/v1/models",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/models"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/models"
     },
     {
       "method": "GET",
       "path": "/api/v1/config",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/config"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/config"
     },
     {
       "method": "GET",
       "path": "/api/v1/stats",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/stats"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/stats"
     },
     {
       "method": "GET",
       "path": "/api/v1/check",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/check"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/check"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check/batch",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/check/batch"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/check/batch"
     },
     {
       "method": "POST",
       "path": "/api/v1/verdict",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/verdict"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/verdict"
     },
     {
       "method": "POST",
       "path": "/api/v1/score",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/score"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/score"
     },
     {
       "method": "POST",
       "path": "/api/v1/sentences",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/sentences"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/sentences"
     },
     {
       "method": "POST",
       "path": "/api/v1/censor",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/censor"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/censor"
     },
     {
       "method": "POST",
       "path": "/api/v1/moderations",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/moderations"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/moderations"
     },
     {
       "method": "POST",
       "path": "/api/v1/profanity",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/profanity"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/profanity"
     },
     {
       "method": "POST",
       "path": "/api/v1/language",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/language"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/language"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/detect",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/fingilish/detect"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/fingilish/detect"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/transliterate",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/fingilish/transliterate"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/fingilish/transliterate"
     },
     {
       "method": "POST",
       "path": "/api/v1/normalize",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/v1/normalize"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/v1/normalize"
     },
     {
       "method": "POST",
       "path": "/api/check",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/api/check"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/api/check"
     },
     {
       "method": "GET",
       "path": "/health",
-      "url": "https://own-producers-participants-levitra.trycloudflare.com/health"
+      "url": "https://corporation-physiology-chevy-sales.trycloudflare.com/health"
     }
   ],
-  "updated_at": "2026-12-01T01:38:02+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46554440542",
-  "run_number": 16,
+  "updated_at": "2026-12-01T06:30:18+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46590298220",
+  "run_number": 17,
   "commit": "2600fb4"
 }
