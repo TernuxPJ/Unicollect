@@ -2,130 +2,130 @@
   "service": "unicollect-guard",
   "status": "online",
   "online": true,
-  "base_url": "https://victorian-mate-mph-characteristics.trycloudflare.com",
+  "base_url": "https://badly-celebs-democrat-nextel.trycloudflare.com",
   "links": {
-    "panel": "https://victorian-mate-mph-characteristics.trycloudflare.com",
-    "api": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1",
-    "health": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/health",
-    "swagger": "https://victorian-mate-mph-characteristics.trycloudflare.com/docs",
-    "redoc": "https://victorian-mate-mph-characteristics.trycloudflare.com/redoc",
-    "openapi": "https://victorian-mate-mph-characteristics.trycloudflare.com/openapi.json",
-    "guide": "https://victorian-mate-mph-characteristics.trycloudflare.com/api-docs"
+    "panel": "https://badly-celebs-democrat-nextel.trycloudflare.com",
+    "api": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1",
+    "health": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/health",
+    "swagger": "https://badly-celebs-democrat-nextel.trycloudflare.com/docs",
+    "redoc": "https://badly-celebs-democrat-nextel.trycloudflare.com/redoc",
+    "openapi": "https://badly-celebs-democrat-nextel.trycloudflare.com/openapi.json",
+    "guide": "https://badly-celebs-democrat-nextel.trycloudflare.com/api-docs"
   },
   "endpoints": [
     {
       "method": "GET",
       "path": "/api/v1",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1"
     },
     {
       "method": "GET",
       "path": "/api/v1/health",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/health"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/health"
     },
     {
       "method": "GET",
       "path": "/api/v1/ready",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/ready"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/ready"
     },
     {
       "method": "GET",
       "path": "/api/v1/info",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/info"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/info"
     },
     {
       "method": "GET",
       "path": "/api/v1/models",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/models"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/models"
     },
     {
       "method": "GET",
       "path": "/api/v1/config",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/config"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/config"
     },
     {
       "method": "GET",
       "path": "/api/v1/stats",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/stats"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/stats"
     },
     {
       "method": "GET",
       "path": "/api/v1/check",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/check"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/check"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/check"
     },
     {
       "method": "POST",
       "path": "/api/v1/check/batch",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/check/batch"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/check/batch"
     },
     {
       "method": "POST",
       "path": "/api/v1/verdict",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/verdict"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/verdict"
     },
     {
       "method": "POST",
       "path": "/api/v1/score",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/score"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/score"
     },
     {
       "method": "POST",
       "path": "/api/v1/sentences",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/sentences"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/sentences"
     },
     {
       "method": "POST",
       "path": "/api/v1/censor",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/censor"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/censor"
     },
     {
       "method": "POST",
       "path": "/api/v1/moderations",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/moderations"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/moderations"
     },
     {
       "method": "POST",
       "path": "/api/v1/profanity",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/profanity"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/profanity"
     },
     {
       "method": "POST",
       "path": "/api/v1/language",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/language"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/language"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/detect",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/fingilish/detect"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/fingilish/detect"
     },
     {
       "method": "POST",
       "path": "/api/v1/fingilish/transliterate",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/fingilish/transliterate"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/fingilish/transliterate"
     },
     {
       "method": "POST",
       "path": "/api/v1/normalize",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/v1/normalize"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/v1/normalize"
     },
     {
       "method": "POST",
       "path": "/api/check",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/api/check"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/api/check"
     },
     {
       "method": "GET",
       "path": "/health",
-      "url": "https://victorian-mate-mph-characteristics.trycloudflare.com/health"
+      "url": "https://badly-celebs-democrat-nextel.trycloudflare.com/health"
     }
   ],
-  "updated_at": "2026-12-02T01:52:14+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46789942648",
-  "run_number": 21,
+  "updated_at": "2026-12-02T06:40:30+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46826130198",
+  "run_number": 22,
   "commit": "2600fb4"
 }
