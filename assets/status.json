@@ -1,8 +1,8 @@
 {
   "status": "online",
-  "url_payload": "aHR0cHM6Ly9yZWNlaXZpbmctY2xhc3NpY3MtY29tcGFuaW9uLWNvbnRhY3RlZC50cnljbG91ZGZsYXJlLmNvbQ==",
-  "updated_at": "2026-12-01T21:00:01+00:00",
-  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46743362116",
-  "run_number": 20,
+  "url_payload": "aHR0cHM6Ly92aWN0b3JpYW4tbWF0ZS1tcGgtY2hhcmFjdGVyaXN0aWNzLnRyeWNsb3VkZmxhcmUuY29t",
+  "updated_at": "2026-12-02T01:52:14+00:00",
+  "run_url": "https://github.com/TernuxPJ/Unicollect/actions/runs/46789942648",
+  "run_number": 21,
   "commit": "2600fb4"
 }
